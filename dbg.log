@@ -1,0 +1,15 @@
+                    ztest │ Bundling UI extension ztest...
+
+✘ [ERROR] Could not resolve "."
+
+    <stdin>:1:7:
+      1 │ import '.';
+        ╵        ~~~
+
+╭─ error ──────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Failed to bundle extension ztest. Please check the extension source code    │
+│  for errors.                                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

@@ -1,0 +1,20 @@
+    checkout-ui-extension │ Bundling UI extension checkout-ui-extension...
+    checkout-ui-extension │ Bundling UI extension checkout-ui-extension...
+
+✘ [ERROR] Could not resolve "."
+
+    <stdin>:1:7:
+      1 │ import '.';
+        ╵        ~~~
+
+[2K[1A[2K[G    crypto-payment-filter │ Building function crypto-payment-filter...
+
+[2K[1A[2K[G    crypto-payment-filter │ Building GraphQL types...
+
+╭─ error ──────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│  Failed to bundle extension checkout-ui-extension. Please check the          │
+│  extension source code for errors.                                           │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
